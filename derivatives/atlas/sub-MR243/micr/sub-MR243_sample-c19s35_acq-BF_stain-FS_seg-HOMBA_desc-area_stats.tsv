@@ -1,0 +1,15 @@
+index	name	side	area_mm2
+120	caudate nucleus (mediodorsal division of the CP)	left	0.688
+124	putamen (lateroventral division of the CP)	left	3.721
+124	putamen (lateroventral division of the CP)	right	0.559
+149	thalamus	left	51.501
+149	thalamus	right	48.961
+174	lateral geniculate nucleus (dorsal lateral geniculate nucleus)	left	7.954
+174	lateral geniculate nucleus (dorsal lateral geniculate nucleus)	right	9.928
+505	cerebral cortex	left	311.09
+505	cerebral cortex	right	333.557
+2001	cerebral white matter (no HOMBA term used)	left	176.606
+2001	cerebral white matter (no HOMBA term used)	right	184.192
+9999	not assigned	n/a	0.053
+9999	not assigned	left	152.842
+9999	not assigned	right	158.923

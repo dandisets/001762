@@ -1,0 +1,23 @@
+{
+  "PixelSize": [
+    0.438748,
+    0.438748
+  ],
+  "PixelSizeUnits": "um",
+  "PixelSizeSource": "ASSUMED. The .jp2 file has no metadata. The value is that of all bright-field files with metadata. It could not be checked.",
+  "OtherAcquisitionParameters": "Scanner, objective and camera are not known: the .jp2 file does not name them.",
+  "BodyPart": "BRAIN",
+  "SampleEnvironment": "ex vivo",
+  "SampleStaining": "Nissl stain; the dye is not known.",
+  "SectionNumber": 75,
+  "SectionNumberNote": "Number from the file name. It is not the position in the brain; see derivatives/stack/stack.tsv.",
+  "PieceLetter": "b",
+  "CompressionHistory": [
+    "The scan itself: format and compression are not known.",
+    "JPEG 2000 without loss, 5:1 against the raw size; this is the .jp2 file named in SourceFile.",
+    "JPEG XL with loss, distance 0.3, in this OME-Zarr file."
+  ],
+  "SourceFile": "mr243Nissl/mr243Nissl_c09_s75b.jp2",
+  "SourceFileSHA256": "b5b218fb8b8f40cc45987ddd6399c689f9a43ede4176a98b2440a7ebf5e1efcf",
+  "Remarks": "Parts of other pieces show at the edge; more pieces may exist than the 2 we have. Lossless .jp2 without metadata; pixel size assumed."
+}

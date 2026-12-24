@@ -1,0 +1,27 @@
+{
+  "Name": "Macaque MR243: Nissl and tracer sections",
+  "BIDSVersion": "1.11.2",
+  "DatasetType": "raw",
+  "GeneratedBy": [
+    {
+      "Name": "dandi-001762",
+      "Version": "0.2.1",
+      "Description": "Each JPEG 2000 file became one OME-Zarr 0.6 file with JPEG XL. Nothing was cropped, turned or recolored.",
+      "CodeURL": "https://github.com/sensein/dandi-001762"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Marina Rita Celestine",
+    "Satrajit Ghosh",
+    "Kabilar Gunalan",
+    "Suzanne Haber",
+    "Julia Lehman",
+    "Chiara Maffei"
+  ],
+  "Funding": [
+    "National Institute of Mental Health, P50MH106435",
+    "National Institute of Mental Health, R24MH117295",
+    "National Institute of Neurological Disorders and Stroke, UM1NS132358"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+ "slide": {
+  "Description": "Old name of the image file."
+ },
+ "filename": {
+  "Description": "Image, relative to the folder rawbids."
+ },
+ "piece": {
+  "Description": "Part of the section that was placed.",
+  "Levels": {
+   "whole": "whole section",
+   "left": "left hemisphere (left and right are inferred, see README.md)",
+   "right": "right hemisphere",
+   "hindbrain": "cerebellum and brainstem"
+  }
+ },
+ "cutting_level": {
+  "Description": "Number of the level along the brain, from front to back."
+ },
+ "depth_mm": {
+  "Description": "Position along the cutting direction in the template, larger = more posterior.",
+  "Units": "mm"
+ },
+ "depth_sd_mm": {
+  "Description": "Estimated uncertainty of the position (standard deviation).",
+  "Units": "mm"
+ },
+ "tilt_deg": {
+  "Description": "Tilt of the cutting plane in the template.",
+  "Units": "degree"
+ },
+ "tilt_sd_deg": {
+  "Description": "Estimated uncertainty of the tilt.",
+  "Units": "degree"
+ },
+ "outline_dice": {
+  "Description": "Overlap of the outlines of tissue and template (Dice), 1 = full overlap."
+ },
+ "gray_white_agreement": {
+  "Description": "Share of the area where the image and the template agree on gray or white matter."
+ },
+ "damaged": {
+  "Description": "True if the section was marked as damaged, by eye. Such a piece gets only the names cerebral cortex and cerebral white matter."
+ },
+ "names_beyond_tissue": {
+  "Description": "True if the piece may have names other than cerebral cortex and cerebral white matter: outline_dice at least 0.90, gray_white_agreement at least 0.75, and not damaged."
+ },
+ "assigned_percent_CHARMSARM": {
+  "Description": "Share of the tissue in the image that has a name in the CHARM and SARM map.",
+  "Units": "percent"
+ },
+ "assigned_percent_HOMBA": {
+  "Description": "The same for the HOMBA map.",
+  "Units": "percent"
+ }
+}

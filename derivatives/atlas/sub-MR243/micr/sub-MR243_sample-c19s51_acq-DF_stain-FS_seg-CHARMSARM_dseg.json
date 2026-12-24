@@ -1,0 +1,39 @@
+{
+ "Description": "Region maps from public atlases, placed by automatic registration. No person drew or checked these regions.",
+ "SpatialReference": "The image itself: label pixel (i, j) covers image pixels 32 i to 32 i + 31",
+ "PixelSize": [
+  14.070432,
+  14.070432
+ ],
+ "PixelSizeUnits": "um",
+ "Sources": [
+  "bids::../../rawbids/sub-MR243/micr/sub-MR243_sample-c19s51_stain-FS_DF.ome.zarr"
+ ],
+ "Template": "LINC macaque template (DANDI:001372)",
+ "Atlas": "CHARM and SARM in NMT v2.0 symmetric",
+ "ManualDrawing": false,
+ "CheckedByPerson": false,
+ "Pieces": [
+  {
+   "piece": "right",
+   "cutting_level": 48,
+   "depth_mm": 12.35,
+   "depth_sd_mm": 0.64,
+   "outline_dice": 0.945,
+   "gray_white_agreement": 0.922,
+   "names_allowed": true,
+   "damaged": false
+  },
+  {
+   "piece": "left",
+   "cutting_level": 48,
+   "depth_mm": 12.35,
+   "depth_sd_mm": 0.64,
+   "outline_dice": 0.938,
+   "gray_white_agreement": 0.866,
+   "names_allowed": true,
+   "damaged": false
+  }
+ ],
+ "AssignedPercent": 89.3
+}

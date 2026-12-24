@@ -1,0 +1,17 @@
+index	name	side	area_mm2
+120	caudate nucleus (mediodorsal division of the CP)	left	11.215
+120	caudate nucleus (mediodorsal division of the CP)	right	9.834
+124	putamen (lateroventral division of the CP)	left	15.932
+124	putamen (lateroventral division of the CP)	right	18.529
+132	external division of globus pallidus	left	11.213
+132	external division of globus pallidus	right	9.623
+133	internal division of globus pallidus	left	6.31
+133	internal division of globus pallidus	right	7.005
+149	thalamus	left	23.715
+149	thalamus	right	24.857
+505	cerebral cortex	left	286.724
+505	cerebral cortex	right	338.101
+2001	cerebral white matter (no HOMBA term used)	left	121.266
+2001	cerebral white matter (no HOMBA term used)	right	118.066
+9999	not assigned	left	220.547
+9999	not assigned	right	233.398

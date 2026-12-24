@@ -1,0 +1,26 @@
+{
+  "participant_id": {
+    "Description": "Animal."
+  },
+  "species": {
+    "Description": "Species, name from the NCBI Taxonomy."
+  },
+  "strain": {
+    "Description": "Strain; not known."
+  },
+  "sex": {
+    "Description": "Sex; not known.",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "age": {
+    "Description": "Age; not known.",
+    "Units": "year"
+  },
+  "weight": {
+    "Description": "Weight; not known.",
+    "Units": "kg"
+  }
+}

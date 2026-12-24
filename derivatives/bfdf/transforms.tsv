@@ -1,0 +1,142 @@
+filename	part	quality	median_px	p90_px	max_px	median_um	p90_um	windows
+sub-MR243/micr/sub-MR243_sample-c19s01_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.74	3.13	4.91	0.76	1.37	160
+sub-MR243/micr/sub-MR243_sample-c19s01_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good	0.9	1.75	3.58	0.39	0.77	81
+sub-MR243/micr/sub-MR243_sample-c19s01_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good	0.84	1.5	2.31	0.37	0.66	79
+sub-MR243/micr/sub-MR243_sample-c19s02_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	2.69	5.06	8.06	1.18	2.23	234
+sub-MR243/micr/sub-MR243_sample-c19s02_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	0.8	1.5	2.27	0.35	0.66	121
+sub-MR243/micr/sub-MR243_sample-c19s02_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.01	1.75	2.95	0.44	0.77	113
+sub-MR243/micr/sub-MR243_sample-c19s03_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.61	3.03	5.23	0.71	1.33	309
+sub-MR243/micr/sub-MR243_sample-c19s03_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good	0.91	1.8	3.21	0.4	0.79	170
+sub-MR243/micr/sub-MR243_sample-c19s03_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good	1.19	2.06	3.16	0.52	0.91	139
+sub-MR243/micr/sub-MR243_sample-c19s04_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	2.71	5.2	9.66	1.19	2.29	422
+sub-MR243/micr/sub-MR243_sample-c19s04_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.5	2.86	4.64	0.66	1.26	230
+sub-MR243/micr/sub-MR243_sample-c19s04_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.03	1.92	2.89	0.45	0.84	192
+sub-MR243/micr/sub-MR243_sample-c19s05_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.99	3.67	6.25	0.87	1.62	538
+sub-MR243/micr/sub-MR243_sample-c19s05_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good	1.64	2.97	4.9	0.72	1.31	283
+sub-MR243/micr/sub-MR243_sample-c19s05_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good	1.21	3.02	5.26	0.53	1.33	255
+sub-MR243/micr/sub-MR243_sample-c19s06_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.52	3.1	5.21	0.67	1.36	612
+sub-MR243/micr/sub-MR243_sample-c19s06_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good	1.11	2.19	3.77	0.49	0.96	328
+sub-MR243/micr/sub-MR243_sample-c19s06_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good	1.04	1.97	4.33	0.46	0.87	284
+sub-MR243/micr/sub-MR243_sample-c19s07_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.86	3.91	7.48	0.82	1.72	720
+sub-MR243/micr/sub-MR243_sample-c19s07_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good	1.52	2.68	4.15	0.67	1.18	375
+sub-MR243/micr/sub-MR243_sample-c19s07_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good	1.21	2.17	3.42	0.53	0.95	345
+sub-MR243/micr/sub-MR243_sample-c19s08_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	7.89	13.57	17.52	3.47	5.97	788
+sub-MR243/micr/sub-MR243_sample-c19s08_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.18	2.16	3.41	0.52	0.95	404
+sub-MR243/micr/sub-MR243_sample-c19s08_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.35	3.35	4.65	0.6	1.47	384
+sub-MR243/micr/sub-MR243_sample-c19s09_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.35	4.42	8.08	1.03	1.94	874
+sub-MR243/micr/sub-MR243_sample-c19s09_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good	1.5	2.71	4.04	0.66	1.19	442
+sub-MR243/micr/sub-MR243_sample-c19s09_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good	1.33	2.62	3.98	0.59	1.15	432
+sub-MR243/micr/sub-MR243_sample-c19s10_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.64	3.2	6.61	0.72	1.4	926
+sub-MR243/micr/sub-MR243_sample-c19s11_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	3.95	6.93	9.94	1.74	3.05	996
+sub-MR243/micr/sub-MR243_sample-c19s11_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.27	2.46	4.0	0.56	1.08	499
+sub-MR243/micr/sub-MR243_sample-c19s11_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.49	2.94	5.44	0.66	1.29	497
+sub-MR243/micr/sub-MR243_sample-c19s12_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	5.87	11.29	14.71	2.58	4.97	1107
+sub-MR243/micr/sub-MR243_sample-c19s12_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.42	2.65	5.1	0.63	1.17	567
+sub-MR243/micr/sub-MR243_sample-c19s12_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.51	2.6	4.46	0.66	1.15	540
+sub-MR243/micr/sub-MR243_sample-c19s13_stain-FS_chunk-01_from-BF_to-DF_mode-image_xfm.json	whole	good	1.2	2.31	3.73	0.53	1.02	626
+sub-MR243/micr/sub-MR243_sample-c19s13_stain-FS_chunk-02_from-BF_to-DF_mode-image_xfm.json	whole	good	1.53	2.68	4.11	0.67	1.18	612
+sub-MR243/micr/sub-MR243_sample-c19s14_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.92	3.67	7.19	0.85	1.61	1357
+sub-MR243/micr/sub-MR243_sample-c19s15_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.94	3.79	8.01	0.85	1.67	1443
+sub-MR243/micr/sub-MR243_sample-c19s16_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good outside the scan fault	2.2	3.58	6.24	0.97	1.58	1394
+sub-MR243/micr/sub-MR243_sample-c19s17_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.19	4.28	8.43	0.96	1.88	1615
+sub-MR243/micr/sub-MR243_sample-c19s18_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.76	4.85	7.11	1.21	2.13	1661
+sub-MR243/micr/sub-MR243_sample-c19s19_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.76	3.67	7.05	0.77	1.61	1867
+sub-MR243/micr/sub-MR243_sample-c19s20_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.22	4.1	7.91	0.98	1.8	1894
+sub-MR243/micr/sub-MR243_sample-c19s21_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.0	3.8	7.41	0.88	1.67	1958
+sub-MR243/micr/sub-MR243_sample-c19s22_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.73	3.41	6.51	0.76	1.5	1945
+sub-MR243/micr/sub-MR243_sample-c19s24_stain-FS_run-1_from-BF_to-DF_mode-image_xfm.json	whole	less exact	3.17	6.39	12.76	1.39	2.81	2230
+sub-MR243/micr/sub-MR243_sample-c19s24_stain-FS_run-2_from-BF_to-DF_mode-image_xfm.json	whole	good	2.31	4.05	6.44	1.02	1.78	2241
+sub-MR243/micr/sub-MR243_sample-c19s25_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.1	3.63	6.18	0.92	1.6	2568
+sub-MR243/micr/sub-MR243_sample-c19s26_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.35	4.35	6.45	1.03	1.91	2598
+sub-MR243/micr/sub-MR243_sample-c19s27_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.26	4.23	7.01	0.99	1.86	2651
+sub-MR243/micr/sub-MR243_sample-c19s28_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.85	3.54	9.14	0.81	1.56	2681
+sub-MR243/micr/sub-MR243_sample-c19s30_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.19	4.09	7.26	0.96	1.8	2437
+sub-MR243/micr/sub-MR243_sample-c19s31_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.01	3.75	7.51	0.89	1.65	2531
+sub-MR243/micr/sub-MR243_sample-c19s32_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.1	3.92	7.62	0.92	1.72	2382
+sub-MR243/micr/sub-MR243_sample-c19s33_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	less exact	3.33	5.43	10.92	1.46	2.39	2362
+sub-MR243/micr/sub-MR243_sample-c19s34_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.12	4.2	7.88	0.93	1.84	2370
+sub-MR243/micr/sub-MR243_sample-c19s35_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.13	3.72	6.65	0.93	1.64	2330
+sub-MR243/micr/sub-MR243_sample-c19s36_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.25	4.59	7.74	0.99	2.02	2426
+sub-MR243/micr/sub-MR243_sample-c19s37_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	less exact	5.0	8.16	14.56	2.2	3.59	2309
+sub-MR243/micr/sub-MR243_sample-c19s38_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.91	3.89	7.21	0.84	1.71	2373
+sub-MR243/micr/sub-MR243_sample-c19s39_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	less exact	3.13	5.54	9.13	1.37	2.43	2228
+sub-MR243/micr/sub-MR243_sample-c19s40_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.07	1.93	2.96	0.47	0.85	171
+sub-MR243/micr/sub-MR243_sample-c19s41_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.31	2.27	3.47	0.58	1.0	132
+sub-MR243/micr/sub-MR243_sample-c19s42_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.1	3.69	5.99	0.92	1.62	1997
+sub-MR243/micr/sub-MR243_sample-c19s43_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	4.01	7.13	18.58	1.76	3.13	2080
+sub-MR243/micr/sub-MR243_sample-c19s43_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.51	3.13	23.86	0.66	1.38	1168
+sub-MR243/micr/sub-MR243_sample-c19s43_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.82	3.39	6.41	0.8	1.49	912
+sub-MR243/micr/sub-MR243_sample-c19s44_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.29	3.83	8.23	1.01	1.69	2069
+sub-MR243/micr/sub-MR243_sample-c19s45_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	4.92	9.06	12.99	2.16	3.99	1893
+sub-MR243/micr/sub-MR243_sample-c19s45_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.62	2.9	5.33	0.71	1.28	883
+sub-MR243/micr/sub-MR243_sample-c19s45_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.9	3.81	12.82	0.84	1.67	1010
+sub-MR243/micr/sub-MR243_sample-c19s46_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.37	4.29	7.16	1.04	1.89	1736
+sub-MR243/micr/sub-MR243_sample-c19s47_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	3.29	5.99	9.39	1.45	2.64	1700
+sub-MR243/micr/sub-MR243_sample-c19s47_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.55	2.84	4.93	0.68	1.25	1012
+sub-MR243/micr/sub-MR243_sample-c19s47_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.38	2.51	5.91	0.6	1.1	688
+sub-MR243/micr/sub-MR243_sample-c19s48_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	3.44	12.61	19.48	1.51	5.54	1700
+sub-MR243/micr/sub-MR243_sample-c19s48_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.94	3.17	4.84	0.86	1.39	932
+sub-MR243/micr/sub-MR243_sample-c19s48_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.49	2.83	5.29	0.65	1.24	768
+sub-MR243/micr/sub-MR243_sample-c19s49_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	5.8	12.38	15.69	2.55	5.44	1499
+sub-MR243/micr/sub-MR243_sample-c19s49_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.96	3.22	5.61	0.86	1.41	844
+sub-MR243/micr/sub-MR243_sample-c19s49_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.96	3.5	5.35	0.86	1.54	655
+sub-MR243/micr/sub-MR243_sample-c19s50_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	3.41	5.35	10.35	1.5	2.35	1293
+sub-MR243/micr/sub-MR243_sample-c19s50_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.55	3.05	5.18	0.68	1.34	759
+sub-MR243/micr/sub-MR243_sample-c19s50_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.59	3.17	7.25	0.7	1.4	534
+sub-MR243/micr/sub-MR243_sample-c19s51_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	2.56	4.26	7.59	1.13	1.87	1631
+sub-MR243/micr/sub-MR243_sample-c19s51_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good	1.9	3.71	6.55	0.84	1.63	926
+sub-MR243/micr/sub-MR243_sample-c19s51_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good	1.87	3.3	5.8	0.82	1.45	705
+sub-MR243/micr/sub-MR243_sample-c19s52_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	4.06	8.33	11.23	1.78	3.66	1521
+sub-MR243/micr/sub-MR243_sample-c19s52_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.36	2.52	5.16	0.6	1.11	827
+sub-MR243/micr/sub-MR243_sample-c19s52_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	2.17	3.92	5.89	0.95	1.72	694
+sub-MR243/micr/sub-MR243_sample-c19s53_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	left half of the image only	1.56	2.88	4.34	0.69	1.26	741
+sub-MR243/micr/sub-MR243_sample-c19s54_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good by halves	3.22	6.54	10.37	1.42	2.88	1430
+sub-MR243/micr/sub-MR243_sample-c19s54_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-left	good by halves	1.73	3.28	5.12	0.76	1.44	797
+sub-MR243/micr/sub-MR243_sample-c19s54_stain-FS_from-BF_to-DF_mode-image_xfm.json	image-right	good by halves	1.58	2.97	4.33	0.69	1.31	633
+sub-MR243/micr/sub-MR243_sample-c19s55_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.81	3.32	5.85	0.8	1.46	1363
+sub-MR243/micr/sub-MR243_sample-c19s56_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.36	2.7	4.2	0.6	1.19	178
+sub-MR243/micr/sub-MR243_sample-c19s57_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.14	1.99	3.72	0.5	0.88	145
+sub-MR243/micr/sub-MR243_sample-c19s58_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.38	2.67	4.32	0.6	1.17	352
+sub-MR243/micr/sub-MR243_sample-c19s59_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.41	2.55	6.8	0.62	1.12	533
+sub-MR243/micr/sub-MR243_sample-c19s60_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.15	2.3	4.25	0.5	1.01	344
+sub-MR243/micr/sub-MR243_sample-c19s61_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.32	2.56	4.02	0.58	1.13	530
+sub-MR243/micr/sub-MR243_sample-c19s62_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.57	3.54	5.36	0.69	1.56	500
+sub-MR243/micr/sub-MR243_sample-c19s63_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.67	2.82	4.16	0.74	1.24	475
+sub-MR243/micr/sub-MR243_sample-c19s64_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.9	3.16	5.64	0.84	1.39	636
+sub-MR243/micr/sub-MR243_sample-c19s65_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.39	2.46	3.97	0.61	1.08	646
+sub-MR243/micr/sub-MR243_sample-c19s66_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.5	2.59	3.67	0.66	1.14	725
+sub-MR243/micr/sub-MR243_sample-c19s67_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.38	2.58	5.24	0.61	1.13	686
+sub-MR243/micr/sub-MR243_sample-c19s68_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	0.89	1.62	2.72	0.39	0.71	122
+sub-MR243/micr/sub-MR243_sample-c19s69_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	1.05	1.8	2.95	0.46	0.79	91
+sub-MR243/micr/sub-MR243_sample-c19s70_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	0.82	1.42	2.46	0.36	0.62	111
+sub-MR243/micr/sub-MR243_sample-c19s71_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	0.91	1.59	2.37	0.4	0.7	124
+sub-MR243/micr/sub-MR243_sample-c19s72_stain-FS_from-BF_to-DF_mode-image_xfm.json	whole	good	0.83	1.63	2.43	0.37	0.72	96
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-01_from-BF_to-DF_mode-image_xfm.json	whole	good	1.24	2.16	3.02	0.55	0.95	689
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-02_from-BF_to-DF_mode-image_xfm.json	whole	good	1.09	1.9	2.81	0.48	0.84	428
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-03_from-BF_to-DF_mode-image_xfm.json	whole	good	0.86	1.56	2.37	0.38	0.68	383
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-04_from-BF_to-DF_mode-image_xfm.json	whole	good	0.85	1.6	3.56	0.37	0.7	244
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-05_from-BF_to-DF_mode-image_xfm.json	whole	good	0.96	1.96	3.12	0.42	0.86	672
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-06_from-BF_to-DF_mode-image_xfm.json	whole	good	0.95	2.34	3.38	0.42	1.03	182
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-07_from-BF_to-DF_mode-image_xfm.json	whole	good	0.91	1.54	2.58	0.4	0.68	359
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-08_from-BF_to-DF_mode-image_xfm.json	whole	good	0.94	1.66	2.34	0.41	0.73	201
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-09_from-BF_to-DF_mode-image_xfm.json	whole	good	1.49	2.78	4.77	0.66	1.22	802
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-10_from-BF_to-DF_mode-image_xfm.json	whole	good	0.94	1.79	2.83	0.42	0.79	617
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-11_from-BF_to-DF_mode-image_xfm.json	whole	good	0.91	1.59	2.46	0.4	0.7	378
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-12_from-BF_to-DF_mode-image_xfm.json	whole	good	0.87	1.66	4.27	0.38	0.73	194
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-13_from-BF_to-DF_mode-image_xfm.json	whole	good	0.87	1.62	2.82	0.38	0.71	156
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-14_from-BF_to-DF_mode-image_xfm.json	whole	good	0.74	1.55	3.03	0.32	0.68	185
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-15_from-BF_to-DF_mode-image_xfm.json	whole	good	1.04	2.05	3.55	0.46	0.9	628
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-16_from-BF_to-DF_mode-image_xfm.json	whole	good	1.09	1.98	3.7	0.48	0.87	607
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-17_from-BF_to-DF_mode-image_xfm.json	whole	good	0.79	1.43	2.53	0.35	0.63	129
+sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-18_from-BF_to-DF_mode-image_xfm.json	whole	good	0.7	1.16	2.17	0.31	0.51	148
+sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-01_from-BF_to-DF_mode-image_xfm.json	whole	good	1.09	1.89	2.97	0.48	0.83	452
+sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-02_from-BF_to-DF_mode-image_xfm.json	whole	good	0.9	1.72	2.48	0.39	0.76	246
+sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-03_from-BF_to-DF_mode-image_xfm.json	whole	good	0.96	1.77	2.93	0.42	0.78	315
+sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-04_from-BF_to-DF_mode-image_xfm.json	whole	good	0.81	1.43	2.02	0.36	0.63	296
+sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-05_from-BF_to-DF_mode-image_xfm.json	whole	good	0.75	1.36	2.35	0.33	0.6	128
+sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-06_from-BF_to-DF_mode-image_xfm.json	whole	good	0.69	1.37	2.38	0.31	0.6	161
+sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-07_from-BF_to-DF_mode-image_xfm.json	whole	good	1.04	1.86	2.91	0.46	0.82	178
+sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-08_from-BF_to-DF_mode-image_xfm.json	whole	good	0.7	1.4	2.23	0.31	0.62	135
+sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-09_from-BF_to-DF_mode-image_xfm.json	whole	good	0.83	1.4	2.21	0.36	0.61	164
+sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-10_from-BF_to-DF_mode-image_xfm.json	whole	good	1.06	1.92	3.16	0.47	0.85	371
+sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-11_from-BF_to-DF_mode-image_xfm.json	whole	good	0.72	1.31	2.28	0.32	0.57	128

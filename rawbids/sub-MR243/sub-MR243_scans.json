@@ -1,0 +1,11 @@
+{
+  "filename": {
+    "Description": "Image."
+  },
+  "acq_time": {
+    "Description": "Time of the scan (UTC), from the metadata of the file; n/a if the file has none."
+  },
+  "source_file": {
+    "Description": "File from which the image was made, with its old name."
+  }
+}

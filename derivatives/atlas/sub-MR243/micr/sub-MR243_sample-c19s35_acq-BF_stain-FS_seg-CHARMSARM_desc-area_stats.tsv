@@ -1,0 +1,14 @@
+index	name	side	area_mm2
+1048	putamen	left	5.73
+1048	putamen	right	1.761
+1105	thalamus	left	51.501
+1105	thalamus	right	48.961
+1151	lateral geniculate nucleus (dorsal)	left	7.954
+1151	lateral geniculate nucleus (dorsal)	right	9.928
+2001	cerebral white matter	left	176.606
+2001	cerebral white matter	right	184.192
+3001	cerebral cortex	left	311.09
+3001	cerebral cortex	right	333.557
+9999	not assigned	n/a	0.053
+9999	not assigned	left	151.521
+9999	not assigned	right	157.721

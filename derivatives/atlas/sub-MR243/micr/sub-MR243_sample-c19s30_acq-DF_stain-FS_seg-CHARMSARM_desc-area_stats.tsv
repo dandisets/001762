@@ -1,0 +1,17 @@
+index	name	side	area_mm2
+1045	caudate nucleus	left	7.148
+1045	caudate nucleus	right	5.755
+1048	putamen	left	25.91
+1048	putamen	right	23.123
+1056	external division of globus pallidus	left	8.238
+1056	external division of globus pallidus	right	7.34
+1057	internal division of globus pallidus	left	6.351
+1057	internal division of globus pallidus	right	6.043
+1105	thalamus	left	32.743
+1105	thalamus	right	35.172
+2001	cerebral white matter	left	132.132
+2001	cerebral white matter	right	132.349
+3001	cerebral cortex	left	353.413
+3001	cerebral cortex	right	362.856
+9999	not assigned	left	182.764
+9999	not assigned	right	183.94

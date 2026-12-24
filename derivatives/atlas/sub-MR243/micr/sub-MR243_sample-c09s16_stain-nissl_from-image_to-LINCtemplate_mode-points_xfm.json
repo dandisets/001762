@@ -1,0 +1,9 @@
+{
+ "Description": "Template point (x right, y front, z up, mm) for points of the image. NaN where no region is assigned.",
+ "Axes": "voxel (i, j) sits at image position (x to the right, y down) in mm given by the affine",
+ "Accuracy": "See README.md",
+ "Sources": [
+  "bids::../../rawbids/sub-MR243/micr/sub-MR243_sample-c09s16_stain-nissl_BF.ome.zarr"
+ ],
+ "Type": "point map, 3 numbers per voxel"
+}

@@ -1,0 +1,109 @@
+{
+ "Description": "Affine transform from the bright-field to the dark-field image of the same tissue. Computed from the images.",
+ "Quality": "good",
+ "QualityNote": "90 % of the checked places are within 5 pixels.",
+ "Direction": "AffineMicrometer and AffinePixel take a point (x, y) of the bright-field image and give the same tissue point in the dark-field image: [xD, yD] = M [xB, yB] + t, with the rows [m11, m12, t1], [m21, m22, t2].",
+ "PixelCenter": "Whole-number pixels are pixel centers; the center of the first pixel is (0, 0). Micrometers are pixel number times pixel size, as in the OME-Zarr images.",
+ "SourceImage": "bids:raw:sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-07_BF.ome.zarr",
+ "TargetImage": "bids:raw:sub-MR243/micr/sub-MR243_sample-c19s73_stain-FS_chunk-02_DF.ome.zarr",
+ "SourcePixelSizeMicrometer": 0.438748,
+ "TargetPixelSizeMicrometer": 0.439701,
+ "TransformType": "affine",
+ "AffineMicrometer": [
+  [
+   1.00001286,
+   0.02027009,
+   12217.92780144
+  ],
+  [
+   -0.0199815,
+   1.00087095,
+   11141.8936468
+  ]
+ ],
+ "InverseAffineMicrometer": [
+  [
+   0.99958264,
+   -0.02024399,
+   -11987.2720524
+  ],
+  [
+   0.01995578,
+   0.99872565,
+   -11371.51323142
+  ]
+ ],
+ "AffinePixel": [
+  [
+   0.99784545,
+   0.02022615,
+   27786.90019226
+  ],
+  [
+   -0.01993819,
+   0.99870168,
+   25339.7050423
+  ]
+ ],
+ "InverseAffinePixel": [
+  [
+   1.00175382,
+   -0.02028797,
+   -27321.54232588
+  ],
+  [
+   0.01999912,
+   1.00089498,
+   -25918.09702021
+  ]
+ ],
+ "NeuroglancerMatrixDarkFieldSource": [
+  [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.99872565,
+   0.01995578,
+   -25918.09702021
+  ],
+  [
+   0.0,
+   -0.02024399,
+   0.99958264,
+   -27321.54232588
+  ]
+ ],
+ "OMEZarr06Affine": [
+  [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   1.00087095,
+   -0.0199815,
+   11141.8936468
+  ],
+  [
+   0.0,
+   0.02027009,
+   1.00001286,
+   12217.92780144
+  ]
+ ],
+ "ErrorOnUnusedWindows": {
+  "median_px": 0.91,
+  "p90_px": 1.54,
+  "max_px": 2.58,
+  "median_um": 0.4,
+  "p90_um": 0.68
+ },
+ "WindowsUsed": 359,
+ "WindowsMeasured": 366
+}

@@ -1,0 +1,29 @@
+{
+  "PixelSize": [
+    0.438748,
+    0.438748
+  ],
+  "PixelSizeUnits": "um",
+  "PixelSizeSource": "Metadata of the .jp2 file.",
+  "Manufacturer": "Zeiss",
+  "ManufacturersModelName": "Axio Scan.Z1",
+  "SoftwareVersions": "ZEN (blue edition) 3.7.096.00000",
+  "Magnification": 10.0,
+  "NumericalAperture": 0.45,
+  "Immersion": "Air",
+  "OtherAcquisitionParameters": "Objective Plan-Apochromat 10x/0.45 M27; camera Hitachi HV-F202SCL; bright field.",
+  "BodyPart": "BRAIN",
+  "SampleEnvironment": "ex vivo",
+  "SampleStaining": "Tracer Fluorescein Dextran (FS in the file names of the laboratory). How the tracer was made visible is not known.",
+  "SectionNumber": 73,
+  "SectionNumberNote": "Number from the file name. It is not the position in the brain; see derivatives/stack/stack.tsv.",
+  "PieceLetter": "h",
+  "CompressionHistory": [
+    "Zeiss CZI from the scanner: JPEG XR with loss, quality 85.",
+    "JPEG 2000 with loss, 18:1 against the raw size; this is the .jp2 file named in SourceFile.",
+    "JPEG XL with loss, distance 0.55, in this OME-Zarr file."
+  ],
+  "SourceFile": "mr243FS_BF/mr243FS_c19_s73h.jp2",
+  "SourceFileSHA256": "7571517eb7fe5686b1629f920ec88f6bb7b87c065080cf803937c50e131b036e",
+  "SourceScan": "mr243FS_c19_s73n.czi"
+}

@@ -1,0 +1,35 @@
+{
+  "Name": "Bright field to dark field transforms",
+  "BIDSVersion": "1.11.2",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "GeneratedBy": [
+    {
+      "Name": "bfdf",
+      "Version": "0.2.0",
+      "Description": "Affine transforms from matched image windows.",
+      "CodeURL": "https://github.com/sensein/dandi-001762/tree/main/bfdf"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "../../rawbids/"
+    }
+  ],
+  "DatasetLinks": {
+    "raw": "../../rawbids/"
+  },
+  "Authors": [
+    "Marina Rita Celestine",
+    "Satrajit Ghosh",
+    "Kabilar Gunalan",
+    "Suzanne Haber",
+    "Julia Lehman",
+    "Chiara Maffei"
+  ],
+  "Funding": [
+    "National Institute of Mental Health, P50MH106435",
+    "National Institute of Mental Health, R24MH117295",
+    "National Institute of Neurological Disorders and Stroke, UM1NS132358"
+  ]
+}

@@ -1,0 +1,11 @@
+index	name	side	area_mm2
+1048	putamen	left	15.857
+1048	putamen	right	10.37
+1105	thalamus	left	54.938
+1105	thalamus	right	56.225
+2001	cerebral white matter	left	163.213
+2001	cerebral white matter	right	181.429
+3001	cerebral cortex	left	334.553
+3001	cerebral cortex	right	323.828
+9999	not assigned	left	148.883
+9999	not assigned	right	147.929

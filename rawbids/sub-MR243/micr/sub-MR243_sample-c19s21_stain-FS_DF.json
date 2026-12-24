@@ -1,0 +1,21 @@
+{
+  "PixelSize": [
+    0.439701,
+    0.439701
+  ],
+  "PixelSizeUnits": "um",
+  "PixelSizeSource": "Metadata of the .jp2 file.",
+  "OtherAcquisitionParameters": "Scanner, objective and camera are not known: the .jp2 file does not name them.",
+  "BodyPart": "BRAIN",
+  "SampleEnvironment": "ex vivo",
+  "SampleStaining": "Tracer Fluorescein Dextran (FS in the file names of the laboratory). How the tracer was made visible is not known.",
+  "SectionNumber": 21,
+  "SectionNumberNote": "Number from the file name. It is not the position in the brain; see derivatives/stack/stack.tsv.",
+  "CompressionHistory": [
+    "The scan itself: format and compression are not known.",
+    "JPEG 2000 with loss, 33:1 against the raw size; this is the .jp2 file named in SourceFile.",
+    "JPEG XL with loss, distance 0.35, in this OME-Zarr file."
+  ],
+  "SourceFile": "mr243FS_DF/mr243FS_c19_s21nDF.jp2",
+  "SourceFileSHA256": "41e4102ad869eba5d9a35d0ccb78336a16ad603418c15047c0bbf7d34ccf8a9b"
+}

@@ -1,0 +1,19 @@
+{
+  "Name": "Haber Lab Connectome - Public data",
+  "BIDSVersion": "1.11.2",
+  "DatasetType": "study",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Marina Rita Celestine",
+    "Satrajit Ghosh",
+    "Kabilar Gunalan",
+    "Suzanne Haber",
+    "Julia Lehman",
+    "Chiara Maffei"
+  ],
+  "Funding": [
+    "National Institute of Mental Health, P50MH106435",
+    "National Institute of Mental Health, R24MH117295",
+    "National Institute of Neurological Disorders and Stroke, UM1NS132358"
+  ]
+}

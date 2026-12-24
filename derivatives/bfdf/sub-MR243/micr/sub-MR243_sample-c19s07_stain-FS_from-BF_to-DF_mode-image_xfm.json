@@ -1,0 +1,314 @@
+{
+ "Description": "Affine transform from the bright-field to the dark-field image of the same tissue. Computed from the images.",
+ "Quality": "good",
+ "QualityNote": "90 % of the checked places are within 5 pixels.",
+ "Direction": "AffineMicrometer and AffinePixel take a point (x, y) of the bright-field image and give the same tissue point in the dark-field image: [xD, yD] = M [xB, yB] + t, with the rows [m11, m12, t1], [m21, m22, t2].",
+ "PixelCenter": "Whole-number pixels are pixel centers; the center of the first pixel is (0, 0). Micrometers are pixel number times pixel size, as in the OME-Zarr images.",
+ "SourceImage": "bids:raw:sub-MR243/micr/sub-MR243_sample-c19s07_stain-FS_BF.ome.zarr",
+ "TargetImage": "bids:raw:sub-MR243/micr/sub-MR243_sample-c19s07_stain-FS_DF.ome.zarr",
+ "SourcePixelSizeMicrometer": 0.438748,
+ "TargetPixelSizeMicrometer": 0.439701,
+ "TransformType": "affine",
+ "AffineMicrometer": [
+  [
+   1.0002175,
+   0.00240646,
+   655.53185393
+  ],
+  [
+   -0.00213687,
+   1.0010223,
+   270.93822957
+  ]
+ ],
+ "InverseAffineMicrometer": [
+  [
+   0.99977741,
+   -0.00240346,
+   -654.73474958
+  ],
+  [
+   0.00213421,
+   0.99897362,
+   -272.05918705
+  ]
+ ],
+ "AffinePixel": [
+  [
+   0.99804965,
+   0.00240124,
+   1490.85822851
+  ],
+  [
+   -0.00213224,
+   0.9988527,
+   616.18743092
+  ]
+ ],
+ "InverseAffinePixel": [
+  [
+   1.00194902,
+   -0.00240868,
+   -1492.27973592
+  ],
+  [
+   0.00213885,
+   1.00114348,
+   -620.08074577
+  ]
+ ],
+ "NeuroglancerMatrixDarkFieldSource": [
+  [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.99897362,
+   0.00213421,
+   -620.08074577
+  ],
+  [
+   0.0,
+   -0.00240346,
+   0.99977741,
+   -1492.27973592
+  ]
+ ],
+ "OMEZarr06Affine": [
+  [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   1.0010223,
+   -0.00213687,
+   270.93822957
+  ],
+  [
+   0.0,
+   0.00240646,
+   1.0002175,
+   655.53185393
+  ]
+ ],
+ "ErrorOnUnusedWindows": {
+  "median_px": 1.86,
+  "p90_px": 3.91,
+  "max_px": 7.48,
+  "median_um": 0.82,
+  "p90_um": 1.72
+ },
+ "WindowsUsed": 720,
+ "WindowsMeasured": 721,
+ "PartsNote": "The two halves of the tissue lie slightly differently in the two scans. For work at full zoom use the transform of the half; a point (x, y) of the bright-field image is in the image-left part if a x + b y <= c in PartsBorder.",
+ "PartsBorderUnits": "x, y and c: full-resolution pixels of the bright-field image; a and b: no unit",
+ "PartsBorder": {
+  "a": 0.019718,
+  "b": -0.000475,
+  "c": 868.64832
+ },
+ "Parts": {
+  "image-left": {
+   "AffineMicrometer": [
+    [
+     1.00005385,
+     0.00254885,
+     655.91438615
+    ],
+    [
+     -0.00202548,
+     1.0010012,
+     270.05111552
+    ]
+   ],
+   "InverseAffineMicrometer": [
+    [
+     0.99994099,
+     -0.00254615,
+     -655.18809037
+    ],
+    [
+     0.00202333,
+     0.99899465,
+     -271.10675021
+    ]
+   ],
+   "AffinePixel": [
+    [
+     0.99788636,
+     0.00254333,
+     1491.7282111
+    ],
+    [
+     -0.00202109,
+     0.99883165,
+     614.16989162
+    ]
+   ],
+   "InverseAffinePixel": [
+    [
+     1.00211295,
+     -0.00255168,
+     -1493.31299601
+    ],
+    [
+     0.00202773,
+     1.00116455,
+     -617.90993967
+    ]
+   ],
+   "NeuroglancerMatrixDarkFieldSource": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.99899465,
+     0.00202333,
+     -617.90993967
+    ],
+    [
+     0.0,
+     -0.00254615,
+     0.99994099,
+     -1493.31299601
+    ]
+   ],
+   "OMEZarr06Affine": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0010012,
+     -0.00202548,
+     270.05111552
+    ],
+    [
+     0.0,
+     0.00254885,
+     1.00005385,
+     655.91438615
+    ]
+   ],
+   "ErrorOnUnusedWindows": {
+    "median_px": 1.52,
+    "p90_px": 2.68,
+    "max_px": 4.15,
+    "median_um": 0.67,
+    "p90_um": 1.18
+   },
+   "WindowsUsed": 375
+  },
+  "image-right": {
+   "AffineMicrometer": [
+    [
+     1.0002504,
+     0.00229058,
+     655.71683339
+    ],
+    [
+     -0.00211775,
+     1.00102907,
+     270.19498823
+    ]
+   ],
+   "InverseAffineMicrometer": [
+    [
+     0.99974482,
+     -0.00228764,
+     -654.93140207
+    ],
+    [
+     0.00211504,
+     0.99896715,
+     -271.30278354
+    ]
+   ],
+   "AffinePixel": [
+    [
+     0.99808247,
+     0.00228561,
+     1491.27892225
+    ],
+    [
+     -0.00211316,
+     0.99885945,
+     614.49709741
+    ]
+   ],
+   "InverseAffinePixel": [
+    [
+     1.00191636,
+     -0.00229261,
+     -1492.72794877
+    ],
+    [
+     0.00211963,
+     1.001137,
+     -618.35674132
+    ]
+   ],
+   "NeuroglancerMatrixDarkFieldSource": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.99896715,
+     0.00211504,
+     -618.35674132
+    ],
+    [
+     0.0,
+     -0.00228764,
+     0.99974482,
+     -1492.72794877
+    ]
+   ],
+   "OMEZarr06Affine": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.00102907,
+     -0.00211775,
+     270.19498823
+    ],
+    [
+     0.0,
+     0.00229058,
+     1.0002504,
+     655.71683339
+    ]
+   ],
+   "ErrorOnUnusedWindows": {
+    "median_px": 1.21,
+    "p90_px": 2.17,
+    "max_px": 3.42,
+    "median_um": 0.53,
+    "p90_um": 0.95
+   },
+   "WindowsUsed": 345
+  }
+ }
+}

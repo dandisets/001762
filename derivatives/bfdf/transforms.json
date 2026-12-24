@@ -1,0 +1,41 @@
+{
+ "filename": {
+  "Description": "Transform file."
+ },
+ "part": {
+  "Description": "Whole slide, or the left or right half of the image."
+ },
+ "quality": {
+  "Description": "Quality of the pair.",
+  "Levels": {
+   "good": "90 % of the checked places are within 5 pixels.",
+   "good by halves": "The same, but only with the transform of each half (Parts). The transform of the whole slide is rough.",
+   "less exact": "One transform fits the whole slide with a larger error; see p90_px.",
+   "left half of the image only": "Only the left half of the image has a transform.",
+   "good outside the scan fault": "Good, except in the area ScanFault, where the dark-field scan is displaced."
+  }
+ },
+ "median_px": {
+  "Description": "Half of the places that were not used for the fit are within this distance. Full-resolution dark-field pixels.",
+  "Units": "pixel"
+ },
+ "p90_px": {
+  "Description": "90 % of these places are within this distance.",
+  "Units": "pixel"
+ },
+ "max_px": {
+  "Description": "Largest distance.",
+  "Units": "pixel"
+ },
+ "median_um": {
+  "Description": "As median_px.",
+  "Units": "um"
+ },
+ "p90_um": {
+  "Description": "As p90_px.",
+  "Units": "um"
+ },
+ "windows": {
+  "Description": "Number of image windows used for the final fit."
+ }
+}

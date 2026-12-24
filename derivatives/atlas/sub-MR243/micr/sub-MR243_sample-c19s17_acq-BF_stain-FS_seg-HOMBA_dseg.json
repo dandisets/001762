@@ -1,0 +1,29 @@
+{
+ "Description": "Region maps from public atlases, placed by automatic registration. No person drew or checked these regions.",
+ "SpatialReference": "The image itself: label pixel (i, j) covers image pixels 32 i to 32 i + 31",
+ "PixelSize": [
+  14.039936,
+  14.039936
+ ],
+ "PixelSizeUnits": "um",
+ "Sources": [
+  "bids::../../rawbids/sub-MR243/micr/sub-MR243_sample-c19s17_stain-FS_BF.ome.zarr"
+ ],
+ "Template": "LINC macaque template (DANDI:001372)",
+ "Atlas": "HOMBA basal ganglia on Mac25Rhesus (Allen Institute, 2025); names and ids from HOMBA for the other regions",
+ "ManualDrawing": false,
+ "CheckedByPerson": false,
+ "Pieces": [
+  {
+   "piece": "whole",
+   "cutting_level": 17,
+   "depth_mm": -16.71,
+   "depth_sd_mm": 0.23,
+   "outline_dice": 0.972,
+   "gray_white_agreement": 0.96,
+   "names_allowed": true,
+   "damaged": false
+  }
+ ],
+ "AssignedPercent": 88.9
+}

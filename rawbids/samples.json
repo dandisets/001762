@@ -1,0 +1,40 @@
+{
+  "sample_id": {
+    "Description": "Physical section."
+  },
+  "participant_id": {
+    "Description": "Animal."
+  },
+  "sample_type": {
+    "Description": "Kind of sample."
+  },
+  "pathology": {
+    "Description": "Pathology; not known."
+  },
+  "derived_from": {
+    "Description": "Sample from which this one was taken; not used."
+  },
+  "series": {
+    "Description": "Series code from the old file name.",
+    "Levels": {
+      "c09": "Nissl series",
+      "c19": "tracer series"
+    }
+  },
+  "section": {
+    "Description": "Section number from the old file name. It is not the position in the brain."
+  },
+  "stain": {
+    "Description": "Stain, as in the file name.",
+    "Levels": {
+      "nissl": "Nissl",
+      "FS": "Tracer Fluorescein Dextran"
+    }
+  },
+  "bright_field_images": {
+    "Description": "Number of bright-field images."
+  },
+  "dark_field_images": {
+    "Description": "Number of dark-field images."
+  }
+}

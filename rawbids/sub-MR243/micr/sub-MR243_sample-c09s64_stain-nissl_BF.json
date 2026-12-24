@@ -1,0 +1,28 @@
+{
+  "PixelSize": [
+    0.438748,
+    0.438748
+  ],
+  "PixelSizeUnits": "um",
+  "PixelSizeSource": "Metadata of the .jp2 file.",
+  "Manufacturer": "Zeiss",
+  "ManufacturersModelName": "Axio Scan.Z1",
+  "SoftwareVersions": "ZEN (blue edition) 3.7.096.00000",
+  "Magnification": 10.0,
+  "NumericalAperture": 0.45,
+  "Immersion": "Air",
+  "OtherAcquisitionParameters": "Objective Plan-Apochromat 10x/0.45 M27; camera Hitachi HV-F202SCL; bright field.",
+  "BodyPart": "BRAIN",
+  "SampleEnvironment": "ex vivo",
+  "SampleStaining": "Nissl stain; the dye is not known.",
+  "SectionNumber": 64,
+  "SectionNumberNote": "Number from the file name. It is not the position in the brain; see derivatives/stack/stack.tsv.",
+  "CompressionHistory": [
+    "Zeiss CZI from the scanner: JPEG XR with loss, quality 85.",
+    "JPEG 2000 with loss, 20:1 against the raw size; this is the .jp2 file named in SourceFile.",
+    "JPEG XL with loss, distance 0.55, in this OME-Zarr file."
+  ],
+  "SourceFile": "mr243Nissl/mr243Nissl_c09_s64n.jp2",
+  "SourceFileSHA256": "27730cbf61f5f84411569b3f22c04842adb9851ed033c0183a0d0f8132717f6e",
+  "SourceScan": "mr243Nissl_c09_s64n.czi"
+}

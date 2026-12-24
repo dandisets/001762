@@ -1,0 +1,12 @@
+index	name	side	area_mm2
+1045	caudate nucleus	left	26.232
+1045	caudate nucleus	right	28.242
+1048	putamen	left	39.274
+1048	putamen	right	38.033
+2001	cerebral white matter	left	89.634
+2001	cerebral white matter	right	118.979
+3001	cerebral cortex	left	233.779
+3001	cerebral cortex	right	299.083
+9999	not assigned	n/a	0.011
+9999	not assigned	left	128.059
+9999	not assigned	right	132.493
