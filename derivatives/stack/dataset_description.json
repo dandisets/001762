@@ -1,32 +1,32 @@
 {
-  "Name": "Order and position of the sections",
-  "BIDSVersion": "1.11.2",
-  "DatasetType": "derivative",
-  "GeneratedBy": [
-    {
-      "Name": "stack",
-      "Version": "0.2.1",
-      "Description": "Table made from an automatic registration of the sections to a macaque template.",
-      "CodeURL": "https://github.com/sensein/dandi-001762"
-    }
-  ],
-  "SourceDatasets": [
-    {
-      "URL": "../../rawbids/"
-    }
-  ],
-  "License": "CC-BY-4.0",
-  "Authors": [
-    "Marina Rita Celestine",
-    "Satrajit Ghosh",
-    "Kabilar Gunalan",
-    "Suzanne Haber",
-    "Julia Lehman",
-    "Chiara Maffei"
-  ],
-  "Funding": [
-    "National Institute of Mental Health, P50MH106435",
-    "National Institute of Mental Health, R24MH117295",
-    "National Institute of Neurological Disorders and Stroke, UM1NS132358"
-  ]
+ "Name": "Order and position of the sections",
+ "BIDSVersion": "1.11.2",
+ "DatasetType": "derivative",
+ "GeneratedBy": [
+  {
+   "Name": "stack",
+   "Version": "commit a2a394a992c0f995f771c335592063cece388fb7",
+   "Description": "Order by the sample numbers; positions from an automatic fit of the sections to a macaque template.",
+   "CodeURL": "https://github.com/sensein/dandi-001762"
+  }
+ ],
+ "SourceDatasets": [
+  {
+   "URL": "../../rawbids/"
+  }
+ ],
+ "License": "CC-BY-4.0",
+ "Authors": [
+  "Marina Rita Celestine",
+  "Satrajit Ghosh",
+  "Kabilar Gunalan",
+  "Suzanne Haber",
+  "Julia Lehman",
+  "Chiara Maffei"
+ ],
+ "Funding": [
+  "National Institute of Mental Health, P50MH106435",
+  "National Institute of Mental Health, R24MH117295",
+  "National Institute of Neurological Disorders and Stroke, UM1NS132358"
+ ]
 }

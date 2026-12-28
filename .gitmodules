@@ -2650,3 +2650,7 @@
 	path = rawbids/sub-MR243/micr/sub-MR243_sample-c19s74_stain-FS_chunk-10_BF.ome.zarr
 	url = https://github.com/dandizarrs/f2c28459-f8ac-4e64-88b4-cca3dd4dc548
 	datalad-id = f85a32b5-3121-43a7-a86e-b84606ae6e34
+[submodule "derivatives/labels/sub-MR243/micr/sub-MR243_desc-labels_dseg.ome.zarr"]
+	path = derivatives/labels/sub-MR243/micr/sub-MR243_desc-labels_dseg.ome.zarr
+	url = https://github.com/dandizarrs/c62f4979-5094-4452-b6fc-0e69f323f08c
+	datalad-id = 5a188931-ec63-4b1e-8810-7f188c8df29a

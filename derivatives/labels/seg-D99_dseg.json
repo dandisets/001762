@@ -1,0 +1,19 @@
+{
+ "Description": "Regions of the set D99. index: number as in the atlas; 9998 and 9999 are ours. mapping: general tissue class of BIDS, from the groups in the atlas; n/a where the atlas does not say it.",
+ "SpatialReference": "orig",
+ "name": {
+  "Description": "Name in the atlas."
+ },
+ "abbreviation": {
+  "Description": "Abbreviation in the atlas."
+ },
+ "color": {
+  "Description": "Color for display."
+ },
+ "group": {
+  "Description": "Group in the atlas."
+ },
+ "subgroup": {
+  "Description": "Subgroup in the atlas."
+ }
+}

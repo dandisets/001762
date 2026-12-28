@@ -1,45 +1,55 @@
 {
-  "filename": {
-    "Description": "Image, relative to the folder rawbids."
-  },
-  "sample_id": {
-    "Description": "Physical section, as in samples.tsv."
-  },
-  "section": {
-    "Description": "Section number from the old file name (23 corrected to 24 for run-1 of c19s24). It is not the position."
-  },
-  "stain": {
-    "Description": "Stain, as in the file name.",
-    "Levels": {
-      "nissl": "Nissl",
-      "FS": "Tracer Fluorescein Dextran"
-    }
-  },
-  "contrast": {
-    "Description": "Kind of image.",
-    "Levels": {
-      "BF": "bright field",
-      "DF": "dark field"
-    }
-  },
-  "chunk": {
-    "Description": "Number of the piece, if the image shows only a part of the section."
-  },
-  "run": {
-    "Description": "Number of the scan, if the same section was scanned twice."
-  },
-  "order": {
-    "Description": "Best known order along the cutting direction, 1 = most anterior. Both images of one section have the same number."
-  },
-  "position_mm": {
-    "Description": "Best known position along the cutting direction, in the space of the template, larger = more posterior. It is not a distance measured in this brain.",
-    "Units": "mm"
-  },
-  "position_sd_mm": {
-    "Description": "Estimated uncertainty of the position (standard deviation).",
-    "Units": "mm"
-  },
-  "position_source": {
-    "Description": "How the position is known."
+ "filename": {
+  "Description": "Image, relative to the folder rawbids."
+ },
+ "sample_id": {
+  "Description": "Physical section, as in samples.tsv."
+ },
+ "section": {
+  "Description": "Section number from the old file name (23 corrected to 24 for run-1 of c19s24). It is not the position."
+ },
+ "stain": {
+  "Description": "Stain, as in the file name.",
+  "Levels": {
+   "nissl": "Nissl",
+   "FS": "Tracer Fluorescein Dextran"
   }
+ },
+ "contrast": {
+  "Description": "Kind of image.",
+  "Levels": {
+   "BF": "bright field",
+   "DF": "dark field"
+  }
+ },
+ "chunk": {
+  "Description": "Number of the piece, if the image shows only a part of the section."
+ },
+ "run": {
+  "Description": "Number of the scan, if the same section was scanned twice."
+ },
+ "order": {
+  "Description": "Order by the sample numbers. The Nissl section comes before the tracer section with the same number. Both images of one section have the same number."
+ },
+ "position_mm": {
+  "Description": "Best known position along the cutting direction, in the space of the template, larger = more posterior. It is not a distance measured in this brain.",
+  "Units": "mm"
+ },
+ "position_sd_mm": {
+  "Description": "Estimated uncertainty of the position (standard deviation).",
+  "Units": "mm"
+ },
+ "position_source": {
+  "Description": "How the position is known."
+ },
+ "order_by_images": {
+  "Description": "Order that the images suggest. It differs from \"order\" only in the groups named in order_group."
+ },
+ "position_mm_by_images": {
+  "Description": "Position if the order of the images were used. n/a where both orders give the same.",
+  "Units": "mm"
+ },
+ "order_group": {
+  "Description": "Group of sections whose order is in question; n/a for all others."
+ }
 }

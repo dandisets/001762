@@ -1,0 +1,248 @@
+{
+ "Activities": [
+  {
+   "Id": "bids::prov#carryARM-11a97b42",
+   "Label": "Carry CHARM and SARM to the LINC template",
+   "Command": "python atlas21.py nmt",
+   "Description": "CHARM and SARM of NMT v2.1 brought to the LINC template with the published transform of DANDI:001372.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327",
+    "bids::prov#antspy-da2b9b11"
+   ],
+   "Used": [
+    "https://afni.nimh.nih.gov/pub/dist/atlases/macaque/nmt/NMT_v2.1_sym.tgz",
+    "bids:linc:derivatives/template/anat/template_res-250um_desc-MSME_T2w.nii.gz",
+    "bids:linc:derivatives/template/xfms/template_from-NMT2sym_to-template_xfm.nii.gz",
+    "bids::prov#python-68129e87"
+   ],
+   "StartedAtTime": "2026-12-27T21:08:03Z"
+  },
+  {
+   "Id": "bids::prov#fitD99-d08229b2",
+   "Label": "Fit the D99 template to NMT v2.1",
+   "Command": "python atlas21.py d99",
+   "Description": "Registration of the D99 v2.0 template to NMT v2.1 symmetric with ANTs SyN. Only the place of the atlas changes, not its names or numbers. The published transform of DANDI:001372 then brings it to the LINC template.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327",
+    "bids::prov#antspy-da2b9b11"
+   ],
+   "Used": [
+    "https://afni.nimh.nih.gov/pub/dist/atlases/macaque/D99_Saleem/D99_v2.0_dist.tgz",
+    "https://afni.nimh.nih.gov/pub/dist/atlases/macaque/nmt/NMT_v2.1_sym.tgz",
+    "bids:linc:derivatives/template/anat/template_res-250um_desc-MSME_T2w.nii.gz",
+    "bids:linc:derivatives/template/xfms/template_from-NMT2sym_to-template_xfm.nii.gz",
+    "bids::prov#python-68129e87"
+   ],
+   "EndedAtTime": "2026-12-27T21:20:30Z"
+  },
+  {
+   "Id": "bids::prov#fitHOMBA-be821ecb",
+   "Label": "Fit the Mac25Rhesus template to NMT v2.1",
+   "Command": "python homba3d.py",
+   "Description": "Registration of Mac25Rhesus to NMT v2.1 symmetric with ANTs SyN, then the published transform of DANDI:001372. Brings the HOMBA basal ganglia to the LINC template.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327",
+    "bids::prov#antspy-da2b9b11"
+   ],
+   "Used": [
+    "https://allen-atlas-assets.s3.us-west-2.amazonaws.com/templates/hmba-adult-rhesusmacaque-mri-template/2025/template_160.nii.gz",
+    "https://allen-atlas-assets.s3.us-west-2.amazonaws.com/annotation-sets/hmba-adult-rhesusmacaque-homba-annotation/2025/annotations_compressed_160.nii.gz",
+    "https://afni.nimh.nih.gov/pub/dist/atlases/macaque/nmt/NMT_v2.1_sym.tgz",
+    "bids:linc:derivatives/template/anat/template_res-250um_desc-MSME_T2w.nii.gz",
+    "bids:linc:derivatives/template/xfms/template_from-NMT2sym_to-template_xfm.nii.gz",
+    "bids::prov#python-68129e87"
+   ],
+   "StartedAtTime": "2026-12-27T21:20:30Z",
+   "EndedAtTime": "2026-12-27T21:24:27Z"
+  },
+  {
+   "Id": "bids::prov#pieces-1919d9f8",
+   "Label": "Find the tissue and its pieces",
+   "Command": "python reduce.py 10; python masks.py; python bf2df.py; python pieces.py",
+   "Description": "Small copies of the images, the tissue on them, and its pieces: halves of the brain, whole sections, hindbrain. Also a coarse fit of bright field to dark field at 56 um.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327",
+    "bids::prov#antspy-da2b9b11"
+   ],
+   "Used": [
+    "bids:raw:.",
+    "bids::prov#python-68129e87"
+   ]
+  },
+  {
+   "Id": "bids::prov#place-eb222750",
+   "Label": "Find the cutting plane and the first place of each section",
+   "Command": "python fine.py C H; python place.py; python affine2d.py",
+   "Description": "Search over depths and cutting angles in the LINC template, then a smooth curve over all sections. The depth range came from an order of the sections that compares Nissl with tracer images (levels.py). Tracer 29 and the right half of Nissl 46 were placed by their neighbors (add29.py, add46.py).",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327",
+    "bids::prov#pytorch-096ee29c"
+   ],
+   "Used": [
+    "bids::prov#entity-f9ebe536",
+    "bids:linc:derivatives/template/anat/template_res-250um_desc-MSME_T2w.nii.gz",
+    "bids:linc:derivatives/template/dwi/template_res-250um_desc-DTI_FA.nii.gz",
+    "bids:linc:derivatives/template/dwi/template_res-250um_desc-SANDI_frac1.nii.gz",
+    "bids:linc:derivatives/template/labels/template_res-250um_desc-brain_mask.nii.gz",
+    "bids:linc:derivatives/template/labels/template_res-250um_desc-regions_dseg.nii.gz",
+    "bids::prov#python-68129e87"
+   ],
+   "StartedAtTime": "2026-12-27T21:24:59Z",
+   "EndedAtTime": "2026-12-27T21:31:39Z"
+  },
+  {
+   "Id": "bids::prov#warp3d-c00509a1",
+   "Label": "Warp the brain to the template in 3-D",
+   "Command": "python vol3d.py; python coherent.py; python vol3d.py affc volc; python warp3d.py linc volc lincD",
+   "Description": "One volume of this brain built from its own sections, then a smooth 3-D warp to the LINC template. Every label goes through this warp. When it was computed, eight of the ten groups with a question about their order stood at the place that the images suggest. It was not computed again after they were moved.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327",
+    "bids::prov#pytorch-096ee29c"
+   ],
+   "Used": [
+    "bids::prov#entity-f9ebe536",
+    "bids::prov#entity-c56acc5c",
+    "bids:linc:derivatives/template/anat/template_res-250um_desc-MSME_T2w.nii.gz",
+    "bids:linc:derivatives/template/dwi/template_res-250um_desc-DTI_FA.nii.gz",
+    "bids:linc:derivatives/template/dwi/template_res-250um_desc-SANDI_frac1.nii.gz",
+    "bids:linc:derivatives/template/labels/template_res-250um_desc-brain_mask.nii.gz",
+    "bids:linc:derivatives/template/labels/template_res-250um_desc-regions_dseg.nii.gz",
+    "bids::prov#python-68129e87"
+   ],
+   "StartedAtTime": "2026-12-27T21:31:39Z",
+   "EndedAtTime": "2026-12-27T21:32:43Z"
+  },
+  {
+   "Id": "bids::prov#ordertest-0c45d00e",
+   "Label": "Compare the order by number with the images",
+   "Command": "python order.py; python pairs2.py; python depth2.py; python order_groups.py ../out; python sections_in.py",
+   "Description": "Likeness of neighboring sections, and depth in the template, for the order by number and for other orders. Ten groups are in question. How sure each case is was set by reading the results, by Claude, an AI model.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327",
+    "bids::prov#pytorch-096ee29c"
+   ],
+   "Used": [
+    "bids::prov#entity-f9ebe536",
+    "bids:linc:derivatives/template/anat/template_res-250um_desc-MSME_T2w.nii.gz",
+    "bids:linc:derivatives/template/dwi/template_res-250um_desc-DTI_FA.nii.gz",
+    "bids:linc:derivatives/template/dwi/template_res-250um_desc-SANDI_frac1.nii.gz",
+    "bids:linc:derivatives/template/labels/template_res-250um_desc-brain_mask.nii.gz",
+    "bids:linc:derivatives/template/labels/template_res-250um_desc-regions_dseg.nii.gz",
+    "bids::prov#python-68129e87"
+   ]
+  },
+  {
+   "Id": "bids::prov#numberorder-f79a517c",
+   "Label": "Move ten groups of sections to number order",
+   "Command": "python order_state.py set number all",
+   "Description": "Gives the sections of the ten groups the depths of their group, sorted by sample number. Nissl 45 to 47 are spread evenly between their neighbors. All other sections keep the depth of the step before.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327"
+   ],
+   "Used": [
+    "bids::prov#entity-c56acc5c",
+    "bids::prov#entity-16b79e12",
+    "bids::prov#python-68129e87"
+   ],
+   "StartedAtTime": "2026-12-27T21:49:35Z"
+  },
+  {
+   "Id": "bids::prov#sectionfit-06c311e2",
+   "Label": "Fit each section to the template",
+   "Command": "python refit.py lincC 1.5 .4; python res2d.py lincD 3 .8; python res2d.py lincC 1.5 .4",
+   "Description": "A smooth bend in the plane of each section, after the 3-D warp, separately for each half of the brain and the hindbrain. The bend follows gray and white matter in the image. Sections that were moved got a new affine fit and a new bend. The right half of Nissl 46 has no bend, because a part of it is missing.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327",
+    "bids::prov#pytorch-096ee29c"
+   ],
+   "Used": [
+    "bids::prov#entity-f9ebe536",
+    "bids::prov#entity-8c5c47fc",
+    "bids::prov#entity-a176815a",
+    "bids:linc:derivatives/template/anat/template_res-250um_desc-MSME_T2w.nii.gz",
+    "bids:linc:derivatives/template/dwi/template_res-250um_desc-DTI_FA.nii.gz",
+    "bids:linc:derivatives/template/dwi/template_res-250um_desc-SANDI_frac1.nii.gz",
+    "bids:linc:derivatives/template/labels/template_res-250um_desc-brain_mask.nii.gz",
+    "bids:linc:derivatives/template/labels/template_res-250um_desc-regions_dseg.nii.gz",
+    "bids::prov#python-68129e87"
+   ],
+   "EndedAtTime": "2026-12-27T22:03:35Z"
+  },
+  {
+   "Id": "bids::prov#outlines-5079ef38",
+   "Label": "Draw outlines by eye for a test",
+   "Command": "python marks.py; python marks2.py; python marks3.py; python marks4.py",
+   "Description": "Outlines and points on some sections, drawn by eye by Claude, an AI model, not by an anatomist. The scripts hold the coordinates. No label is taken from them. They were used to choose between ways and settings of the fit, and the certainty values 1 and 2 rest on them.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327"
+   ],
+   "Used": [
+    "bids:raw:.",
+    "bids::prov#python-68129e87"
+   ]
+  },
+  {
+   "Id": "bids::prov#borders-67d3c401",
+   "Label": "Compare the borders of the atlases with the outlines",
+   "Command": "python maps.py eye",
+   "Description": "Distance between the atlas border and the outline, for each structure and atlas. It is agreement between two estimates, not proof.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327"
+   ],
+   "Used": [
+    "bids::prov#entity-b1aaf360",
+    "bids::prov#entity-f9ebe536",
+    "bids::prov#entity-8c5c47fc",
+    "bids::prov#entity-a176815a",
+    "bids::prov#entity-492ea675",
+    "bids::prov#entity-0da5aa54",
+    "bids::prov#entity-54686e1f",
+    "bids::prov#entity-90d683f4",
+    "bids::prov#python-68129e87"
+   ],
+   "StartedAtTime": "2026-12-27T22:07:48Z",
+   "EndedAtTime": "2026-12-27T22:09:50Z"
+  },
+  {
+   "Id": "bids::prov#carry-9a5b5a4e",
+   "Label": "Carry the regions onto the sections",
+   "Command": "python maps_vol.py; python maps.py make 4 all",
+   "Description": "Every tissue pixel gets the region that the atlas has at its place in the template. After the fit, no border is moved to follow the image: places where gray and white matter of the image do not match the atlas are only marked (certainty 8). Tissue up to 1.25 mm outside the labels of the atlas gets the nearest label. Missing tissue is left out, not filled.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327"
+   ],
+   "Used": [
+    "bids::prov#entity-f9ebe536",
+    "bids::prov#entity-8c5c47fc",
+    "bids::prov#entity-a176815a",
+    "bids::prov#entity-492ea675",
+    "bids::prov#entity-0da5aa54",
+    "bids::prov#entity-54686e1f",
+    "bids::prov#entity-90d683f4",
+    "bids::prov#python-68129e87"
+   ],
+   "EndedAtTime": "2026-12-27T22:36:06Z"
+  },
+  {
+   "Id": "bids::prov#write-5e937125",
+   "Label": "Write the label store",
+   "Command": "python store21.py STORE all; python dataset21.py OUT STORE TIMES.json COMMIT",
+   "Description": "One OME-Zarr 0.6 with a group for each section, its tables and its sidecar. The place of the bright-field images comes from derivatives/bfdf, except for tracer 53, which has the coarse transform of bf2df.py.",
+   "AssociatedWith": [
+    "bids::prov#dandi-001762-39e1b327"
+   ],
+   "Used": [
+    "bids::prov#entity-c7fe8008",
+    "bids::prov#entity-a0d91229",
+    "bids::prov#entity-16b79e12",
+    "bids::prov#entity-31d7165f",
+    "https://allen-atlas-assets.s3.us-west-2.amazonaws.com/terminologies/hmba-mammalian-homba-terminology/2025/terminology.csv",
+    "https://github.com/brain-bican/harmonized_ontology_of_mammalian_brain_anatomy_ontology/releases/download/v2026-04-28/homba-base.obo",
+    "bids:bfdf:.",
+    "bids::prov#python-68129e87"
+   ],
+   "StartedAtTime": "2026-12-27T22:53:05Z",
+   "EndedAtTime": "2026-12-27T22:58:40Z"
+  }
+ ]
+}

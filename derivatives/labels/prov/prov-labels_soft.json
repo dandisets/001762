@@ -1,0 +1,34 @@
+{
+ "Software": [
+  {
+   "Id": "bids::prov#dandi-001762-39e1b327",
+   "Label": "dandi-001762, folder atlas",
+   "Version": "commit a2a394a992c0f995f771c335592063cece388fb7",
+   "AlternativeIdentifier": [
+    "https://github.com/sensein/dandi-001762"
+   ]
+  },
+  {
+   "Id": "bids::prov#antspy-da2b9b11",
+   "Label": "ANTsPy",
+   "Version": "0.5.3",
+   "AlternativeIdentifier": [
+    "https://github.com/ANTsX/ANTsPy"
+   ],
+   "ActedOnBehalfOf": [
+    "bids::prov#dandi-001762-39e1b327"
+   ]
+  },
+  {
+   "Id": "bids::prov#pytorch-096ee29c",
+   "Label": "PyTorch",
+   "Version": "2.16.0",
+   "AlternativeIdentifier": [
+    "https://github.com/pytorch/pytorch"
+   ],
+   "ActedOnBehalfOf": [
+    "bids::prov#dandi-001762-39e1b327"
+   ]
+  }
+ ]
+}

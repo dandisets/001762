@@ -1,0 +1,171 @@
+{
+ "Files": [
+  {
+   "Id": "https://afni.nimh.nih.gov/pub/dist/atlases/macaque/nmt/NMT_v2.1_sym.tgz",
+   "Label": "NMT v2.1 symmetric with CHARM and SARM",
+   "Checksum": [
+    {
+     "ChecksumAlgorithm": "spdx:checksumAlgorithm_sha256",
+     "ChecksumValue": "35c8770f050403a8e77416521116131fddeead82c732f929fd70e1b0f0ddb51c"
+    }
+   ]
+  },
+  {
+   "Id": "https://afni.nimh.nih.gov/pub/dist/atlases/macaque/D99_Saleem/D99_v2.0_dist.tgz",
+   "Label": "D99 v2.0: atlas and its template",
+   "Checksum": [
+    {
+     "ChecksumAlgorithm": "spdx:checksumAlgorithm_sha256",
+     "ChecksumValue": "3ae655acc0d33a155dad5cfa3383f65beec31a2b3386b397f3b1d40bf654f9a0"
+    }
+   ]
+  },
+  {
+   "Id": "https://allen-atlas-assets.s3.us-west-2.amazonaws.com/templates/hmba-adult-rhesusmacaque-mri-template/2025/template_160.nii.gz",
+   "Label": "Mac25Rhesus template, 0.16 mm",
+   "Checksum": [
+    {
+     "ChecksumAlgorithm": "spdx:checksumAlgorithm_sha256",
+     "ChecksumValue": "a139bdb6ddfce550dfc5fa8aae4d2bb4c3a8005329817a43e2da5695f865c25a"
+    }
+   ]
+  },
+  {
+   "Id": "https://allen-atlas-assets.s3.us-west-2.amazonaws.com/annotation-sets/hmba-adult-rhesusmacaque-homba-annotation/2025/annotations_compressed_160.nii.gz",
+   "Label": "HOMBA basal ganglia on Mac25Rhesus, 0.16 mm",
+   "Checksum": [
+    {
+     "ChecksumAlgorithm": "spdx:checksumAlgorithm_sha256",
+     "ChecksumValue": "4fe297fa8d8e90b7713c759b3c071624775bf3211097f4f116f9cba94bba69c7"
+    }
+   ]
+  },
+  {
+   "Id": "https://allen-atlas-assets.s3.us-west-2.amazonaws.com/terminologies/hmba-mammalian-homba-terminology/2025/terminology.csv",
+   "Label": "HOMBA terms, 2025",
+   "Checksum": [
+    {
+     "ChecksumAlgorithm": "spdx:checksumAlgorithm_sha256",
+     "ChecksumValue": "f0131888ef69cdf81de6199101d36684eaffe056864761af3059513dd08fa43f"
+    }
+   ]
+  },
+  {
+   "Id": "https://github.com/brain-bican/harmonized_ontology_of_mammalian_brain_anatomy_ontology/releases/download/v2026-04-28/homba-base.obo",
+   "Label": "HOMBA ontology with links to UBERON, release 2026-04-28",
+   "Checksum": [
+    {
+     "ChecksumAlgorithm": "spdx:checksumAlgorithm_sha256",
+     "ChecksumValue": "a6389d61d31c1dd3a3c06fff274ac6d149cd01d4c72bb43191fc37b64f27f1e0"
+    }
+   ]
+  }
+ ],
+ "Datasets": [
+  {
+   "Id": "bids:raw:.",
+   "Label": "Macaque MR243: Nissl and tracer sections"
+  },
+  {
+   "Id": "bids:bfdf:.",
+   "Label": "Bright field to dark field transforms"
+  },
+  {
+   "Id": "bids:linc:.",
+   "Label": "LINC macaque template, DANDI:001372"
+  }
+ ],
+ "prov:Entity": [
+  {
+   "Id": "bids::prov#entity-0da5aa54",
+   "Label": "CHARM and SARM on the LINC template",
+   "GeneratedBy": [
+    "bids::prov#carryARM-11a97b42"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-54686e1f",
+   "Label": "D99 v2 on the LINC template",
+   "GeneratedBy": [
+    "bids::prov#fitD99-d08229b2"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-90d683f4",
+   "Label": "HOMBA basal ganglia on the LINC template",
+   "GeneratedBy": [
+    "bids::prov#fitHOMBA-be821ecb"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-f9ebe536",
+   "Label": "Pieces of tissue with a gray and white contrast",
+   "GeneratedBy": [
+    "bids::prov#pieces-1919d9f8"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-31d7165f",
+   "Label": "Coarse transforms from bright field to dark field",
+   "GeneratedBy": [
+    "bids::prov#pieces-1919d9f8"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-c56acc5c",
+   "Label": "Cutting angle, first depth and affine fit of each section",
+   "GeneratedBy": [
+    "bids::prov#place-eb222750"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-a176815a",
+   "Label": "3-D warp between this brain and the LINC template",
+   "GeneratedBy": [
+    "bids::prov#warp3d-c00509a1"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-16b79e12",
+   "Label": "Ten groups of sections whose order is in question",
+   "GeneratedBy": [
+    "bids::prov#ordertest-0c45d00e"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-8c5c47fc",
+   "Label": "Final depth of each section in the LINC template",
+   "GeneratedBy": [
+    "bids::prov#numberorder-f79a517c"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-492ea675",
+   "Label": "Fit of each section",
+   "GeneratedBy": [
+    "bids::prov#sectionfit-06c311e2"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-b1aaf360",
+   "Label": "Outlines drawn by an AI model, not by an anatomist",
+   "GeneratedBy": [
+    "bids::prov#outlines-5079ef38"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-a0d91229",
+   "Label": "Distance between atlas borders and outlines",
+   "GeneratedBy": [
+    "bids::prov#borders-67d3c401"
+   ]
+  },
+  {
+   "Id": "bids::prov#entity-c7fe8008",
+   "Label": "Region maps before they were written to the store",
+   "GeneratedBy": [
+    "bids::prov#carry-9a5b5a4e"
+   ]
+  }
+ ]
+}

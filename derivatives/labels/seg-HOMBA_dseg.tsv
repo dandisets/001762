@@ -1,0 +1,20 @@
+index	name	abbreviation	color	mapping	homba_id	uberon_id
+121	head of caudate nucleus	CaH	#b83a00	9	HOMBA:10335	UBERON:0002626
+122	body of caudate nucleus	CaB	#e60049	9	HOMBA:10336	UBERON:0002630
+123	tail of caudate nucleus (caudolateral division of the CP)	CaT	#c941a7	9	HOMBA:10337	UBERON:0002628
+125	rostral putamen	PuR	#0010d9	9	HOMBA:11537	n/a
+2446	middle putamen	PuM	#00bfff	9	HOMBA:AA30859	n/a
+126	caudal putamen	PuC	#0060ff	9	HOMBA:11538	n/a
+129	core of nucleus accumbens	NACc	#ffa300	9	HOMBA:10340	UBERON:0012170
+130	shell of nucleus accumbens	NACs	#e6d800	9	HOMBA:10341	UBERON:0012171
+936	olfactory tubercle	OT	#911eb4	9	HOMBA:10310	UBERON:0001883
+117	interstitial nucleus of posterior limb of anterior commissure (fundus of striatum)	IPAC	#6bfcd2	9	HOMBA:10388	n/a
+127	ventral subdivision of PuC	PuCv	#7bab88	9	HOMBA:146034754	n/a
+112	amygdalostriatal transition area	AStr	#dcbeff	9	HOMBA:10381	n/a
+132	external division of globus pallidus	GPe	#53db33	9	HOMBA:10343	n/a
+134	ventral pallidum	VeP	#9b19f5	9	HOMBA:10345	UBERON:0002778
+133	internal division of globus pallidus	GPi	#a7db33	9	HOMBA:10344	UBERON:0002477
+198	subthalamic nucleus	STH	#907991	9	HOMBA:10466	UBERON:0001906
+360	substantia nigra	SN	#89522a	10	HOMBA:12251	UBERON:0002038
+1358	ventral tegmental area	VTA	#dd6a22	10	HOMBA:12261	UBERON:0002691
+9999	not assigned	NA	#5a5a5a	n/a	n/a	n/a

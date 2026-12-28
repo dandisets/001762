@@ -1,0 +1,58 @@
+{
+ "Description": "Regions of the set ARM. index: number as in the atlas; 9998 and 9999 are ours. mapping: general tissue class of BIDS, from the groups in the atlas; n/a where the atlas does not say it.",
+ "SpatialReference": "orig",
+ "name": {
+  "Description": "Name in the atlas."
+ },
+ "abbreviation": {
+  "Description": "Abbreviation in the atlas."
+ },
+ "color": {
+  "Description": "Color for display."
+ },
+ "plain_name": {
+  "Description": "Name without the prefix for the side."
+ },
+ "side": {
+  "Description": "Side of the brain."
+ },
+ "part": {
+  "Description": "CHARM (cortex) or SARM (below the cortex)."
+ },
+ "level1": {
+  "Description": "Level 1 of the atlas: number of the region that holds this one."
+ },
+ "level2": {
+  "Description": "Level 2 of the atlas: number of the region that holds this one."
+ },
+ "level3": {
+  "Description": "Level 3 of the atlas: number of the region that holds this one."
+ },
+ "level4": {
+  "Description": "Level 4 of the atlas: number of the region that holds this one."
+ },
+ "level5": {
+  "Description": "Level 5 of the atlas: number of the region that holds this one."
+ },
+ "level6": {
+  "Description": "Level 6 of the atlas: number of the region that holds this one."
+ },
+ "level1_name": {
+  "Description": "Level 1 of the atlas: name of the region that holds this one."
+ },
+ "level2_name": {
+  "Description": "Level 2 of the atlas: name of the region that holds this one."
+ },
+ "level3_name": {
+  "Description": "Level 3 of the atlas: name of the region that holds this one."
+ },
+ "level4_name": {
+  "Description": "Level 4 of the atlas: name of the region that holds this one."
+ },
+ "level5_name": {
+  "Description": "Level 5 of the atlas: name of the region that holds this one."
+ },
+ "level6_name": {
+  "Description": "Level 6 of the atlas: name of the region that holds this one."
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "sample_id": {
+  "Description": "Physical section, as in samples.tsv of the images."
+ },
+ "order": {
+  "Description": "Order of the sections by their sample numbers. The Nissl section comes before the tracer section with the same number. Nissl 40 has two rows and one number. position_mm says where a section lies."
+ },
+ "series": {
+  "Description": "tracer or Nissl."
+ },
+ "section": {
+  "Description": "Section number."
+ },
+ "part": {
+  "Description": "Part of the brain."
+ },
+ "pieces": {
+  "Description": "Pieces that were fitted: R and L halves, W whole, H hindbrain."
+ },
+ "order_by_images": {
+  "Description": "Order that the images suggest."
+ },
+ "flag": {
+  "Description": "\"order\": the order is in question. \"no place\": the pieces have no place in the template."
+ },
+ "verdict": {
+  "Description": "How clearly the images speak for the other order: strong, good or weak."
+ },
+ "position_mm": {
+  "Description": "Position along the cutting direction in the space of the LINC template, larger = more posterior. Not a distance measured in this brain.",
+  "Units": "mm"
+ },
+ "position_sd_mm": {
+  "Description": "Estimated uncertainty of the position (standard deviation).",
+  "Units": "mm"
+ },
+ "main_regions": {
+  "Description": "The five largest regions of the set ARM on this section."
+ },
+ "certainty": {
+  "Description": "Which structures were tested on this section or within 3 levels."
+ },
+ "order_used": {
+  "Description": "Order that the labels follow."
+ },
+ "position_mm_by_images": {
+  "Description": "Position if the order of the images were used. Only for sections in question.",
+  "Units": "mm"
+ },
+ "warning": {
+  "Description": "Text of the warning, if there is one."
+ },
+ "order_group": {
+  "Description": "Group of sections whose order is in question."
+ },
+ "no_place": {
+  "Description": "Why the section has no regions; n/a for sections with regions."
+ }
+}

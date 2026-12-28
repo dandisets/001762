@@ -1,0 +1,19 @@
+{
+ "Description": "Regions of the set HOMBA. index: number as in the atlas; 9998 and 9999 are ours. mapping: general tissue class of BIDS, from the groups in the atlas; n/a where the atlas does not say it.",
+ "SpatialReference": "orig",
+ "name": {
+  "Description": "Name in the atlas."
+ },
+ "abbreviation": {
+  "Description": "Abbreviation in the atlas."
+ },
+ "color": {
+  "Description": "Color for display."
+ },
+ "homba_id": {
+  "Description": "Identifier in HOMBA."
+ },
+ "uberon_id": {
+  "Description": "Identifier in UBERON that the HOMBA ontology gives for this region."
+ }
+}

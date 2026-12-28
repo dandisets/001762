@@ -1,0 +1,20 @@
+{
+ "Environments": [
+  {
+   "Id": "bids::prov#python-68129e87",
+   "Label": "Rocky Linux 8.10 with Python 3.12.13",
+   "OperatingSystem": "Rocky Linux 8.10",
+   "Dependencies": {
+    "antspyx": "0.5.3",
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "opencv-python-headless": "5.1.0.95",
+    "pandas": "3.1.2",
+    "scikit-image": "0.26.0",
+    "scipy": "1.18.1",
+    "torch": "2.16.0",
+    "zarr": "3.5.0"
+   }
+  }
+ ]
+}

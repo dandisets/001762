@@ -1,0 +1,44 @@
+{
+ "Name": "Region labels on the sections of MR243",
+ "BIDSVersion": "1.11.2",
+ "DatasetType": "derivative",
+ "License": "CC-BY-4.0",
+ "GeneratedBy": [
+  {
+   "Name": "dandi-001762, folder atlas",
+   "Version": "commit a2a394a992c0f995f771c335592063cece388fb7",
+   "Description": "Regions of three public atlases fitted to the sections by software, not checked by a person. The steps are in prov/.",
+   "CodeURL": "https://github.com/sensein/dandi-001762"
+  }
+ ],
+ "SourceDatasets": [
+  {
+   "URL": "../../rawbids/"
+  },
+  {
+   "URL": "../bfdf/"
+  },
+  {
+   "URL": "https://dandiarchive.org/dandiset/001372/draft",
+   "Version": "draft of December 2026"
+  }
+ ],
+ "DatasetLinks": {
+  "raw": "../../rawbids/",
+  "bfdf": "../bfdf/",
+  "linc": "https://dandiarchive.org/dandiset/001372/draft"
+ },
+ "Authors": [
+  "Marina Rita Celestine",
+  "Satrajit Ghosh",
+  "Kabilar Gunalan",
+  "Suzanne Haber",
+  "Julia Lehman",
+  "Chiara Maffei"
+ ],
+ "Funding": [
+  "National Institute of Mental Health, P50MH106435",
+  "National Institute of Mental Health, R24MH117295",
+  "National Institute of Neurological Disorders and Stroke, UM1NS132358"
+ ]
+}
