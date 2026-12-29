@@ -1014,3 +1014,15 @@
 	path = derivatives/labels/sub-MR243/micr/sub-MR243_desc-labels_dseg.ome.zarr
 	url = https://github.com/dandizarrs/c62f4979-5094-4452-b6fc-0e69f323f08c
 	datalad-id = 5a188931-ec63-4b1e-8810-7f188c8df29a
+[submodule "derivatives/allineate/sub-MR243/micr/sub-MR243_stain-nissl_space-LINC_desc-stacked_BF.ome.zarr"]
+	path = derivatives/allineate/sub-MR243/micr/sub-MR243_stain-nissl_space-LINC_desc-stacked_BF.ome.zarr
+	url = https://github.com/dandizarrs/e7c77c39-ffa8-42c0-b216-6883d91aa409
+	datalad-id = f65f5ae2-dc03-433f-ba07-d7a4cd75b754
+[submodule "derivatives/allineate/template/template_res-250um_desc-MSME_T2w.ome.zarr"]
+	path = derivatives/allineate/template/template_res-250um_desc-MSME_T2w.ome.zarr
+	url = https://github.com/dandizarrs/d52293ae-4f95-48a8-899e-51cb3768d7f7
+	datalad-id = a72fb964-342f-4111-855c-e2aeafcae9b1
+[submodule "derivatives/allineate/sub-MR243/micr/sub-MR243_stain-FS_space-LINC_desc-stacked_DF.ome.zarr"]
+	path = derivatives/allineate/sub-MR243/micr/sub-MR243_stain-FS_space-LINC_desc-stacked_DF.ome.zarr
+	url = https://github.com/dandizarrs/37eb72a7-28dc-4a25-9cc5-071d6edc4013
+	datalad-id = f50e4497-e104-456a-bc39-679feff89f9b
