@@ -1026,3 +1026,7 @@
 	path = derivatives/allineate/sub-MR243/micr/sub-MR243_stain-FS_space-LINC_desc-stacked_DF.ome.zarr
 	url = https://github.com/dandizarrs/37eb72a7-28dc-4a25-9cc5-071d6edc4013
 	datalad-id = f50e4497-e104-456a-bc39-679feff89f9b
+[submodule "derivatives/allineate/sub-MR243/micr/sub-MR243_stain-FS_space-LINC_desc-stacked_BF.ome.zarr"]
+	path = derivatives/allineate/sub-MR243/micr/sub-MR243_stain-FS_space-LINC_desc-stacked_BF.ome.zarr
+	url = https://github.com/dandizarrs/b545daf1-0953-4480-9094-06fabc45edd0
+	datalad-id = 3eddfce0-eeb9-4f22-86a6-2283e00d40a8

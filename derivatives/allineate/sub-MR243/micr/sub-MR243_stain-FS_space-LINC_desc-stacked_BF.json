@@ -1,0 +1,4 @@
+{
+ "Description": "Sections at their places in the template, one voxel thick, because their thickness is not known. Nothing is filled between them. Each section is flat: the points of its stored field were moved onto the plane fitted to them (median 0.23 mm, 99 % within 1.0 mm, at most 1.5 mm). Where two sections share a voxel, the stronger stain wins, here the darker one. The three colors of the bright field image; glass is left empty (0). Placed by software, not checked by a person.",
+ "SpatialReference": "bids::template/template_res-250um_desc-MSME_T2w.ome.zarr"
+}
